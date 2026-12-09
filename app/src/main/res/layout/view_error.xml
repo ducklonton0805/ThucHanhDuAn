@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <LinearLayout android:id="@+id/error_notice" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Notice">
+        <TextView android:id="@+id/notice_title" style="@style/Hnue.NoticeTitle" android:text="Chưa hoàn thành" />
+        <TextView android:id="@+id/notice_body" style="@style/Hnue.NoticeBody" android:text="Vui lòng thử lại." />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton android:id="@+id/error_retry" style="@style/Hnue.Button.Secondary" android:text="Thử lại" />
+</LinearLayout>

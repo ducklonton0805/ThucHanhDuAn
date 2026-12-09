@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_results">
+    <TextView android:id="@+id/page_title" style="@style/Hnue.Title" android:text="Kết quả học tập" />
+    <TextView android:id="@+id/page_subtitle" style="@style/Hnue.Subtitle" android:text="Theo dõi điểm số và tiến độ tích lũy" />
+    <include layout="@layout/view_academic_summary" />
+    <com.example.duancongnghe.ChoiceField android:id="@+id/results_term" android:layout_width="match_parent" android:layout_height="wrap_content" app:labelText="Học kỳ" />
+    <LinearLayout android:id="@+id/results_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/results_calculation" style="@style/Hnue.Button.Secondary" android:text="Cách tính điểm và GPA" />
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

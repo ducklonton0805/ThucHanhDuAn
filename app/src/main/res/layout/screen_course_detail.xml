@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_course_detail">
+    <TextView android:id="@+id/course_meta" style="@style/Hnue.Metadata" tools:text="COMP122 · 3 tín chỉ" />
+    <TextView android:id="@+id/course_name" style="@style/Hnue.Title" tools:text="Toán rời rạc" android:textStyle="bold" android:layout_marginTop="6dp" />
+    <TextView android:id="@+id/course_state" style="@style/Hnue.Status" tools:text="Đã đạt" />
+    <LinearLayout android:id="@+id/course_result" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Kết quả học phần" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="B · 3,0 / 4" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/course_category" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Nhóm kiến thức" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="Cơ sở ngành" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/course_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Giới thiệu học phần" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="Nội dung học phần" />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton android:id="@+id/course_edit" style="@style/Hnue.Button.Primary" android:text="Chỉnh sửa" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/course_add" style="@style/Hnue.Button.Primary" android:text="Thêm vào lộ trình" />
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

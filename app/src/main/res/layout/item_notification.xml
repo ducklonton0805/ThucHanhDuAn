@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="88dp" android:layout_marginTop="10dp" android:padding="14dp" android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/bg_notification_item" android:clickable="true" android:focusable="true">
+    <ImageView android:layout_width="40dp" android:layout_height="40dp" android:padding="9dp" android:src="@drawable/ic_bell" android:tint="@color/primary" android:background="@drawable/bg_blue_soft" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp" android:layout_marginEnd="12dp" android:duplicateParentState="true">
+        <TextView android:id="@+id/notification_title" style="@style/Hnue.Body" android:fontFamily="sans-serif-medium" android:textSize="15sp" tools:text="Lịch đăng ký học phần" />
+        <TextView android:id="@+id/notification_preview" style="@style/Hnue.Metadata" android:layout_marginTop="4dp" android:maxLines="2" android:ellipsize="end" tools:text="Sinh viên kiểm tra lịch học kỳ mới." />
+        <TextView android:id="@+id/notification_status" style="@style/Hnue.Metadata" android:textSize="12sp" android:layout_marginTop="6dp" android:textColor="@color/notification_status" android:duplicateParentState="true" tools:text="Chưa đọc" />
+    </LinearLayout>
+    <View android:id="@+id/notification_unread_dot" android:layout_width="8dp" android:layout_height="8dp" android:background="@drawable/bg_notification_dot" android:importantForAccessibility="no" />
+</LinearLayout>

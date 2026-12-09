@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <style name="Hnue" />
+    <style name="Hnue.Body">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style>
+    <style name="Hnue.Title" parent="Hnue.Body">
+        <item name="android:textSize">24sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:accessibilityHeading">true</item>
+    </style>
+    <style name="Hnue.Subtitle" parent="Hnue.Body">
+        <item name="android:textColor">@color/muted</item>
+        <item name="android:layout_marginTop">6dp</item>
+    </style>
+    <style name="Hnue.Section" parent="Hnue.Title">
+        <item name="android:textSize">18sp</item>
+        <item name="android:layout_marginTop">22dp</item>
+    </style>
+    <style name="Hnue.Metadata" parent="Hnue.Body">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/muted</item>
+    </style>
+    <style name="Hnue.Card">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:layout_marginTop">9dp</item>
+        <item name="android:background">@drawable/bg_surface</item>
+    </style>
+    <style name="Hnue.FactLabel" parent="Hnue.Metadata">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Hnue.FactValue" parent="Hnue.Body">
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:layout_marginTop">5dp</item>
+    </style>
+    <style name="Hnue.FieldLabel" parent="Hnue.Body">
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:layout_marginTop">14dp</item>
+    </style>
+    <style name="Hnue.Field" parent="Widget.AppCompat.EditText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:paddingLeft">14dp</item>
+        <item name="android:paddingRight">14dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textColorHint">@color/muted</item>
+        <item name="android:background">@drawable/login_field_background</item>
+        <item name="android:saveEnabled">false</item>
+    </style>
+    <style name="Hnue.Button" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:gravity">center</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+    <style name="Hnue.Button.Primary" parent="Hnue.Button">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/paper</item>
+    </style>
+    <style name="Hnue.Button.Secondary" parent="Hnue.Button">
+        <item name="backgroundTint">@color/paper</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/line</item>
+    </style>
+    <style name="Hnue.NavigationRow" parent="Hnue.Card">
+        <item name="android:minHeight">72dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:background">@drawable/bg_clickable_surface</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+    <style name="Hnue.NavigationIcon">
+        <item name="android:layout_width">40dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:padding">9dp</item>
+        <item name="android:background">@drawable/bg_blue_soft</item>
+        <item name="android:tint">@color/primary</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+    <style name="Hnue.NavigationTitle" parent="Hnue.Body">
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Hnue.NavigationSubtitle" parent="Hnue.Metadata">
+        <item name="android:layout_marginTop">3dp</item>
+    </style>
+    <style name="Hnue.Status" parent="Hnue.Body">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:paddingLeft">8dp</item>
+        <item name="android:paddingRight">8dp</item>
+        <item name="android:paddingTop">5dp</item>
+        <item name="android:paddingBottom">5dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/status_text</item>
+        <item name="android:background">@drawable/bg_status</item>
+    </style>
+    <style name="Hnue.Notice" parent="Hnue.Card">
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:background">@drawable/bg_notice</item>
+    </style>
+    <style name="Hnue.NoticeTitle" parent="Hnue.Body">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/notice_text</item>
+        <item name="android:duplicateParentState">true</item>
+    </style>
+    <style name="Hnue.NoticeBody" parent="Hnue.Body">
+        <item name="android:textSize">13sp</item>
+        <item name="android:layout_marginTop">5dp</item>
+        <item name="android:textColor">@color/notice_text</item>
+        <item name="android:duplicateParentState">true</item>
+    </style>
+</resources>

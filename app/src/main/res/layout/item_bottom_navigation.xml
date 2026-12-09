@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:minHeight="62dp" android:paddingStart="2dp" android:paddingEnd="2dp" android:paddingTop="5dp" android:paddingBottom="4dp" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+    <ImageView android:id="@+id/nav_icon" android:layout_width="44dp" android:layout_height="30dp" android:padding="4dp" android:tint="@color/navigation_text" android:background="@drawable/bg_nav_icon" android:importantForAccessibility="no" tools:src="@drawable/ic_home" />
+    <TextView android:id="@+id/nav_label" style="@style/Hnue.Metadata" android:layout_width="wrap_content" android:textSize="10sp" android:textColor="@color/navigation_text" android:gravity="center" tools:text="Trang chủ" />
+</LinearLayout>

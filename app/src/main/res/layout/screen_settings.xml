@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_settings">
+    <TextView android:id="@+id/page_title" style="@style/Hnue.Title" android:text="Cấu hình học vụ" />
+    <TextView android:id="@+id/page_subtitle" style="@style/Hnue.Subtitle" android:text="Tổng tín chỉ và giới hạn theo kỳ." />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Tổng tín chỉ yêu cầu" android:labelFor="@id/settings_required" />
+    <EditText android:id="@+id/settings_required" style="@style/Hnue.Field" android:hint="Tổng tín chỉ yêu cầu" android:inputType="number" android:singleLine="true" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Giới hạn tín chỉ một kỳ" android:labelFor="@id/settings_limit" />
+    <EditText android:id="@+id/settings_limit" style="@style/Hnue.Field" android:hint="Giới hạn tín chỉ một kỳ" android:inputType="number" android:singleLine="true" />
+    <LinearLayout android:id="@+id/settings_notice" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Notice">
+        <TextView android:id="@+id/notice_title" style="@style/Hnue.NoticeTitle" android:text="Quy định áp dụng" />
+        <TextView android:id="@+id/notice_body" style="@style/Hnue.NoticeBody" android:text="Hiện dùng một cấu hình tín chỉ chung và ngưỡng đạt 4/10. Cần đối chiếu quy định chương trình." />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton android:id="@+id/settings_save" style="@style/Hnue.Button.Primary" android:text="Lưu" />
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

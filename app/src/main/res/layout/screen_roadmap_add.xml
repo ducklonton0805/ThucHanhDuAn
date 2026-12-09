@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/screen_roadmap_add" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" tools:padding="20dp">
+    <TextView style="@style/Hnue.Metadata" android:text="BẢN XEM TRƯỚC · CHƯA LƯU MÁY CHỦ" android:textColor="@color/primary" />
+    <TextView style="@style/Hnue.Title" android:text="Thêm vào lộ trình" android:layout_marginTop="8dp" />
+    <TextView android:id="@+id/rp_catalog_course" style="@style/Hnue.Subtitle" tools:text="COMM107 · 2 tín chỉ Nghệ thuật đại cương" />
+    <com.example.duancongnghe.ChoiceField android:id="@+id/rp_catalog_plan" android:layout_width="match_parent" android:layout_height="wrap_content" app:labelText="Lộ trình của tôi" />
+    <com.example.duancongnghe.ChoiceField android:id="@+id/rp_catalog_term" android:layout_width="match_parent" android:layout_height="wrap_content" app:labelText="Học kỳ dự kiến" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/rp_catalog_save" style="@style/Hnue.Button.Primary" android:text="Thêm học phần" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/rp_catalog_overview" style="@style/Hnue.Button.Secondary" android:text="Quản lý lộ trình" />
+</LinearLayout>

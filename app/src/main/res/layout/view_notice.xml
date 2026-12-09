@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <LinearLayout android:id="@+id/notice_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Notice">
+        <TextView android:id="@+id/notice_title" style="@style/Hnue.NoticeTitle" android:text="Thông báo" />
+        <TextView android:id="@+id/notice_body" style="@style/Hnue.NoticeBody" android:text="Nội dung thông báo" />
+    </LinearLayout>
+</LinearLayout>

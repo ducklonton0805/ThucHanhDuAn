@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:id="@+id/program_title" style="@style/Hnue.Section" tools:text="Cử nhân Công nghệ thông tin" />
+    <LinearLayout android:id="@+id/program_major" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Ngành đào tạo" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="7480201 · Cử nhân Công nghệ thông tin" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/program_summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Thời gian / tín chỉ" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="4 năm · 125 tín chỉ" />
+    </LinearLayout>
+    <TextView style="@style/Hnue.Metadata" android:text="Giáo dục thể chất và Quốc phòng được tính riêng." android:layout_marginTop="8dp" />
+    <TextView style="@style/Hnue.Section" android:text="Khối kiến thức" />
+    <LinearLayout android:id="@+id/program_groups" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    <TextView style="@style/Hnue.Section" android:text="Danh sách học phần" />
+    <LinearLayout android:id="@+id/program_courses" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

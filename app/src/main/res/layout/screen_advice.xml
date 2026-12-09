@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_advice">
+    <TextView android:id="@+id/page_title" style="@style/Hnue.Title" android:text="Trợ lý AI" />
+    <TextView android:id="@+id/page_subtitle" style="@style/Hnue.Subtitle" android:text="Tư vấn học tập cá nhân." />
+    <LinearLayout android:id="@+id/ai_notice" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Notice">
+        <TextView android:id="@+id/notice_title" style="@style/Hnue.NoticeTitle" android:text="Tính năng đang phát triển" />
+        <TextView android:id="@+id/notice_body" style="@style/Hnue.NoticeBody" android:text="Giao diện đã được chuẩn bị. Nhà trường sẽ bổ sung chức năng tư vấn sau." />
+    </LinearLayout>
+    <TextView style="@style/Hnue.FieldLabel" android:text="Câu hỏi của bạn" android:labelFor="@id/ai_question" />
+    <EditText android:id="@+id/ai_question" style="@style/Hnue.Field" android:hint="Câu hỏi của bạn" android:inputType="textMultiLine" android:singleLine="false" android:gravity="top" android:minLines="3" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/ai_send" style="@style/Hnue.Button.Primary" android:text="Gửi câu hỏi" />
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

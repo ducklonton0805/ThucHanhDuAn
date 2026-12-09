@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/item_roadmap_plan" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" tools:padding="20dp" tools:context=".MainActivity">
+    <LinearLayout style="@style/Hnue.Card" android:orientation="vertical">
+        <TextView android:id="@+id/rp_card_tag" style="@style/Hnue.Metadata" android:text="BẢN NHÁP · VÍ DỤ" />
+        <TextView android:id="@+id/rp_card_name" style="@style/Hnue.Section" android:text="Lộ trình cân bằng" android:layout_marginTop="8dp" />
+        <TextView android:id="@+id/rp_card_summary" style="@style/Hnue.Subtitle" android:text="18 tín chỉ · 2 học kỳ" />
+        <TextView android:id="@+id/rp_card_goal" style="@style/Hnue.Metadata" android:text="Mục tiêu học tập" android:layout_marginTop="8dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/rp_card_open" style="@style/Hnue.Button.Secondary" android:text="Xem lộ trình" />
+    </LinearLayout>
+</LinearLayout>

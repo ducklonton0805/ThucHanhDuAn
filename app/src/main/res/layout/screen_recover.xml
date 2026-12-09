@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_recover">
+    <TextView android:id="@+id/page_title" style="@style/Hnue.Title" android:text="Khôi phục mật khẩu" />
+    <TextView android:id="@+id/page_subtitle" style="@style/Hnue.Subtitle" android:text="Tài khoản do nhà trường cấp." />
+    <LinearLayout android:id="@+id/recover_notice" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Notice">
+        <TextView android:id="@+id/notice_title" style="@style/Hnue.NoticeTitle" android:text="Liên hệ bộ phận hỗ trợ" />
+        <TextView android:id="@+id/notice_body" style="@style/Hnue.NoticeBody" android:text="Cung cấp mã sinh viên cho bộ phận quản trị để được cấp lại mật khẩu. Sau khi nhận mật khẩu tạm, hãy đổi mật khẩu khi đăng nhập." />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton android:id="@+id/recover_back" style="@style/Hnue.Button.Primary" android:text="Về đăng nhập" />
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

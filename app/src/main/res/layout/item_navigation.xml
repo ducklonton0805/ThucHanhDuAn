@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="72dp" android:background="@drawable/bg_clickable_surface" android:clickable="true" android:focusable="true" android:layout_marginTop="9dp" android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp">
+    <ImageView android:id="@+id/item_icon" android:layout_width="40dp" android:layout_height="40dp" android:padding="9dp" android:tint="@color/primary" android:background="@drawable/bg_blue_soft" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:layout_marginEnd="8dp" android:orientation="vertical">
+        <TextView android:id="@+id/item_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="15sp" android:textColor="@color/ink" android:fontFamily="sans-serif-medium" />
+        <TextView android:id="@+id/item_subtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:textSize="13sp" android:textColor="@color/muted" />
+    </LinearLayout>
+    <ImageView android:layout_width="18dp" android:layout_height="18dp" android:importantForAccessibility="no" android:src="@drawable/ic_next" />
+</LinearLayout>

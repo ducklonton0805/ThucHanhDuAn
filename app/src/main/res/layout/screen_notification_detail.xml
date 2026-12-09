@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_notification_detail">
+    <TextView android:id="@+id/notification_detail_title" style="@style/Hnue.Title" tools:text="Lịch học kỳ mới" />
+    <TextView style="@style/Hnue.Subtitle" android:text="Thông báo nhà trường" />
+    <LinearLayout android:id="@+id/notification_detail_body" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Nội dung" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="Thông tin" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

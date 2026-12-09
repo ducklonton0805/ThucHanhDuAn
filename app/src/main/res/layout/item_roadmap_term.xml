@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/item_roadmap_term" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" tools:padding="20dp" tools:context=".MainActivity">
+    <TextView android:id="@+id/rp_term_title" style="@style/Hnue.Section" android:text="Học kỳ 5 · 9 tín chỉ" />
+    <LinearLayout android:id="@+id/rp_term_courses" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

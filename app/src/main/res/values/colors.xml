@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <color name="canvas">#F3F7FC</color>
+    <color name="paper">#FFFFFF</color>
+    <color name="ink">#152B4B</color>
+    <color name="muted">#51647E</color>
+    <color name="forest">@color/primary</color>
+    <color name="forest_deep">@color/primary_dark</color>
+    <color name="mint">@color/primary_soft</color>
+    <color name="lime">@color/primary_on_dark</color>
+    <color name="line">#D9E3F0</color>
+    <color name="amber">#FFF0D4</color>
+    <color name="amber_ink">#784601</color>
+    <color name="error_ink">#A1282D</color>
+    <color name="error_bg">#FCE5E5</color>
+    <color name="blue">#2828E9</color>
+    <color name="primary">#1D4E9E</color>
+    <color name="primary_dark">#14386F</color>
+    <color name="primary_soft">#E5EEFC</color>
+    <color name="primary_on_dark">#D9EEFF</color>
+    <color name="progress_track">#547DB4</color>
+    <color name="navigation_button_background">#26FFFFFF</color>
+    <color name="success_ink">#24613D</color>
+    <color name="success_bg">#E8F3EC</color>
+</resources>

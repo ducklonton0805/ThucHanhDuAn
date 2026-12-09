@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/screen_roadmap_detail" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" tools:padding="20dp" tools:context=".MainActivity">
+    <TextView style="@style/Hnue.Metadata" android:text="BẢN XEM TRƯỚC · DỮ LIỆU VÍ DỤ" android:textColor="@color/primary" android:layout_marginBottom="8dp" />
+    <TextView android:id="@+id/rp_detail_name" style="@style/Hnue.Title" android:text="Lộ trình cân bằng" />
+    <TextView android:id="@+id/rp_detail_meta" style="@style/Hnue.Subtitle" android:text="Bản nháp · Dữ liệu ví dụ" />
+    <LinearLayout style="@style/Hnue.Card" android:orientation="vertical">
+        <TextView android:id="@+id/rp_summary" style="@style/Hnue.Title" android:text="18 tín chỉ · 2 học kỳ" />
+        <TextView android:id="@+id/rp_detail_goal" style="@style/Hnue.Subtitle" android:text="Mục tiêu học tập" />
+    </LinearLayout>
+    <LinearLayout style="@style/Hnue.Card" android:orientation="vertical">
+        <TextView style="@style/Hnue.NavigationTitle" android:text="Góc giải thích đề xuất" />
+        <TextView style="@style/Hnue.Subtitle" android:text="Ví dụ cách giải thích: chia đều khối lượng học tập và ưu tiên kiến thức nền trước các học phần ứng dụng." />
+        <TextView style="@style/Hnue.Metadata" android:text="Chưa đối chiếu bảng điểm hoặc tiên quyết thực tế. Không dùng phương án này làm xác nhận đủ điều kiện đăng ký." android:layout_marginTop="8dp" />
+    </LinearLayout>
+    <TextView style="@style/Hnue.Section" android:text="Kế hoạch theo học kỳ" />
+    <LinearLayout android:id="@+id/rp_terms" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    <TextView android:id="@+id/rp_course_empty" style="@style/Hnue.Subtitle" android:text="Chưa có học phần. Bấm Thêm học phần để bắt đầu." />
+    <com.google.android.material.button.MaterialButton android:id="@+id/rp_add_course" style="@style/Hnue.Button.Primary" android:text="＋ Thêm học phần" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/rp_edit" style="@style/Hnue.Button.Secondary" android:text="Chỉnh sửa lộ trình" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/rp_delete" style="@style/Hnue.Button.Secondary" android:text="Xóa lộ trình" />
+</LinearLayout>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_grade_detail">
+    <TextView android:id="@+id/grade_detail_meta" style="@style/Hnue.Metadata" tools:text="COMP122 · 3 tín chỉ" />
+    <TextView android:id="@+id/grade_detail_name" style="@style/Hnue.Title" tools:text="Toán rời rạc" android:textStyle="bold" android:layout_marginTop="6dp" />
+    <TextView android:id="@+id/grade_detail_term" style="@style/Hnue.Metadata" tools:text="HK1 2024–2025" android:layout_marginTop="8dp" />
+    <TextView android:id="@+id/grade_detail_status" style="@style/Hnue.Status" tools:text="Đã đạt" />
+    <LinearLayout android:id="@+id/grade_detail_total" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Điểm tổng kết / 10" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="8,07" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/grade_detail_letter" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Điểm chữ / hệ 4" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="B+ · 3,5 / 4" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/grade_missing" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Notice">
+        <TextView android:id="@+id/notice_title" style="@style/Hnue.NoticeTitle" android:text="Chưa có điểm thành phần" />
+        <TextView android:id="@+id/notice_body" style="@style/Hnue.NoticeBody" android:text="Bản ghi hiện có điểm tổng kết. Nhà trường có thể bổ sung ba điểm thành phần." />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/grade_components" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:id="@+id/grade_attendance" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+            <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Chuyên cần · 10%" />
+            <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="Thông tin" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/grade_midterm" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+            <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Giữa kỳ · 30%" />
+            <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="Thông tin" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/grade_final" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+            <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Cuối kỳ · 60%" />
+            <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="Thông tin" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/grade_formula" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Notice">
+            <TextView android:id="@+id/notice_title" style="@style/Hnue.NoticeTitle" android:text="Công thức tổng kết" />
+            <TextView android:id="@+id/notice_body" style="@style/Hnue.NoticeBody" android:text="Chuyên cần × 0,10 + Giữa kỳ × 0,30 + Cuối kỳ × 0,60" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/grade_credits" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Khối lượng học phần" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="Thông tin" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

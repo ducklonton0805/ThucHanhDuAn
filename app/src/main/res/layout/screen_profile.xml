@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_profile">
+    <LinearLayout android:id="@+id/profile_identity" style="@style/Hnue.Card" android:layout_marginTop="0dp" android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/profile_avatar" android:layout_width="52dp" android:layout_height="52dp" android:gravity="center" android:background="@drawable/bg_profile_avatar" android:text="SV" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/paper" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+            <TextView android:id="@+id/profile_name" style="@style/Hnue.Body" android:textSize="18sp" android:textStyle="bold" android:accessibilityHeading="true" tools:text="Trần Quốc Huy" />
+            <TextView android:id="@+id/profile_role" style="@style/Hnue.Metadata" android:layout_marginTop="4dp" tools:text="MSV: sv01 · Khóa K73" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/profile_account" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Tài khoản nhà trường" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="sv01" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/profile_student_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:id="@+id/profile_major" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+            <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Ngành đào tạo" />
+            <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="Công nghệ thông tin" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton android:id="@+id/profile_password" style="@style/Hnue.Button.Secondary" android:text="Đổi mật khẩu" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/profile_logout" style="@style/Hnue.Button.Secondary" android:text="Đăng xuất" />
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

@@ -1,0 +1,40 @@
+# Local build/IDE state
+.gradle/
+.idea/
+**/build/
+**/.externalNativeBuild/
+**/.cxx/
+*.iml
+local.properties
+captures/
+.DS_Store
+Thumbs.db
+
+# Python environments/runtime data; backend/seed is intentionally tracked
+**/.venv/
+**/__pycache__/
+*.py[cod]
+backend/.deps/
+backend/data/
+backend/backups/
+*.sqlite3
+*.db
+*.bak
+*.mdf
+*.ldf
+*.log
+
+# Credentials and machine configuration
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pem
+**/secrets.properties
+
+# Local QA outputs and downloaded tools
+tools/.runtime/
+.tools/
+reports/

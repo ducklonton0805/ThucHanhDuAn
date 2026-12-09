@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_course_edit">
+    <TextView android:id="@+id/page_title" style="@style/Hnue.Title" android:text="Thông tin học phần" />
+    <TextView android:id="@+id/page_subtitle" style="@style/Hnue.Subtitle" android:text="Mã đã tồn tại sẽ cập nhật học phần tương ứng." />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Mã học phần" android:labelFor="@id/edit_code" />
+    <EditText android:id="@+id/edit_code" style="@style/Hnue.Field" android:hint="Mã học phần" android:inputType="text" android:singleLine="true" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Tên học phần" android:labelFor="@id/edit_name" />
+    <EditText android:id="@+id/edit_name" style="@style/Hnue.Field" android:hint="Tên học phần" android:inputType="text" android:singleLine="true" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Tín chỉ" android:labelFor="@id/edit_credits" />
+    <EditText android:id="@+id/edit_credits" style="@style/Hnue.Field" android:hint="Tín chỉ" android:inputType="number" android:singleLine="true" android:text="3" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Nhóm kiến thức" android:labelFor="@id/edit_category" />
+    <EditText android:id="@+id/edit_category" style="@style/Hnue.Field" android:hint="Nhóm kiến thức" android:inputType="text" android:singleLine="true" android:text="Bắt buộc" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Mã học phần tiên quyết (có thể để trống)" android:labelFor="@id/edit_prior" />
+    <EditText android:id="@+id/edit_prior" style="@style/Hnue.Field" android:hint="Mã học phần tiên quyết (có thể để trống)" android:inputType="text" android:singleLine="true" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Giới thiệu học phần" android:labelFor="@id/edit_description" />
+    <EditText android:id="@+id/edit_description" style="@style/Hnue.Field" android:hint="Giới thiệu học phần" android:inputType="textMultiLine" android:singleLine="false" android:gravity="top" android:minLines="3" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/edit_course_save" style="@style/Hnue.Button.Primary" android:text="Lưu học phần" />
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

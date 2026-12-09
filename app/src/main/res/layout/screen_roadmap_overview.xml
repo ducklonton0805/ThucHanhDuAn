@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/screen_roadmap_overview" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" tools:padding="20dp" tools:context=".MainActivity">
+    <TextView style="@style/Hnue.Metadata" android:text="BẢN XEM TRƯỚC · DỮ LIỆU VÍ DỤ" android:textColor="@color/primary" android:layout_marginBottom="8dp" />
+    <TextView style="@style/Hnue.Title" android:text="Lộ trình học tập" />
+    <TextView style="@style/Hnue.Subtitle" android:text="Chủ động kế hoạch. Theo sát mục tiêu." />
+    <LinearLayout style="@style/Hnue.Card" android:orientation="vertical" android:background="@drawable/bg_blue_soft">
+        <TextView style="@style/Hnue.Section" android:text="Đề xuất dành cho bạn" android:layout_marginTop="0dp" />
+        <TextView style="@style/Hnue.Subtitle" android:text="Xác định mục tiêu, chọn nhịp học và xem cách phân bổ học phần theo từng học kỳ." />
+        <com.google.android.material.button.MaterialButton android:id="@+id/rp_start" style="@style/Hnue.Button.Primary" android:text="Khám phá đề xuất AI" />
+    </LinearLayout>
+    <TextView android:id="@+id/rp_count" style="@style/Hnue.Section" android:text="Lộ trình của tôi" />
+    <LinearLayout android:id="@+id/rp_plans" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    <TextView android:id="@+id/rp_empty" style="@style/Hnue.Subtitle" android:text="Chưa có lộ trình. Tạo phương án đầu tiên để bắt đầu." />
+    <com.google.android.material.button.MaterialButton android:id="@+id/rp_manual" style="@style/Hnue.Button.Secondary" android:text="＋ Tạo lộ trình thủ công" />
+    <TextView style="@style/Hnue.Metadata" android:text="Các phương án trên là ví dụ để thử giao diện, được đặt lại khi đăng xuất. Chưa có AI phân tích hồ sơ hoặc kiểm tra học vụ." android:layout_marginTop="12dp" />
+</LinearLayout>

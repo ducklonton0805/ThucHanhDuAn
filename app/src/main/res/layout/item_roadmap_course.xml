@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/item_roadmap_course" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" tools:padding="20dp" tools:context=".MainActivity">
+    <LinearLayout style="@style/Hnue.Card" android:orientation="vertical">
+        <TextView android:id="@+id/rp_course_meta" style="@style/Hnue.Metadata" android:text="COMP267 · 3 tín chỉ" />
+        <TextView android:id="@+id/rp_course_name" style="@style/Hnue.NavigationTitle" android:text="Lập trình hướng đối tượng" android:layout_marginTop="4dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/rp_course_edit" style="@style/Hnue.Button.Secondary" android:text="Chỉnh sửa" app:icon="@drawable/ic_edit" app:iconGravity="textStart" app:iconSize="18dp" app:iconTint="@color/primary" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_calculation">
+    <TextView android:id="@+id/page_title" style="@style/Hnue.Title" android:text="Cách tính điểm" />
+    <TextView android:id="@+id/page_subtitle" style="@style/Hnue.Subtitle" android:text="Điểm học phần và GPA tích lũy" />
+    <LinearLayout android:id="@+id/calculation_score" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Điểm học phần" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" android:text="Chuyên cần × 10% + Giữa kỳ × 30% + Cuối kỳ × 60%" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/calculation_scale" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Quy đổi điểm chữ" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" android:text="A: từ 8,5 · 4,0 điểm&#10;B+: từ 8,0 đến dưới 8,5 · 3,5 điểm&#10;B: từ 7,0 đến dưới 8,0 · 3,0 điểm&#10;C+: từ 6,5 đến dưới 7,0 · 2,5 điểm&#10;C: từ 5,5 đến dưới 6,5 · 2,0 điểm&#10;D+: từ 5,0 đến dưới 5,5 · 1,5 điểm&#10;D: từ 4,0 đến dưới 5,0 · 1,0 điểm&#10;F: dưới 4,0 · 0 điểm" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/calculation_gpa4" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="GPA hệ 4" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" android:text="Tổng (điểm hệ 4 × tín chỉ) / tổng tín chỉ đã có điểm." />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/calculation_gpa10" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Trung bình hệ 10" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" android:text="Tổng (điểm học phần × tín chỉ) / tổng tín chỉ đã có điểm." />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/calculation_repeat" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Học lại" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" android:text="Mỗi mã học phần tính một lần theo điểm cao nhất. Thể chất và Quốc phòng không tính vào GPA." />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

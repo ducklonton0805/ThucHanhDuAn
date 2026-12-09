@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_request_detail">
+    <TextView android:id="@+id/request_detail_title" style="@style/Hnue.Title" tools:text="Hỗ trợ đăng ký học phần" />
+    <TextView android:id="@+id/request_detail_status" style="@style/Hnue.Subtitle" tools:text="Chờ phản hồi" />
+    <LinearLayout android:id="@+id/request_detail_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Sinh viên gửi" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="Thông tin" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/request_detail_response" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Phản hồi" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="Thông tin" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/request_admin_actions" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <TextView style="@style/Hnue.FieldLabel" android:text="Nội dung phản hồi" android:labelFor="@id/request_response" />
+        <EditText android:id="@+id/request_response" style="@style/Hnue.Field" android:hint="Nội dung phản hồi" android:inputType="textMultiLine" android:singleLine="false" android:gravity="top" android:minLines="3" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/request_reply" style="@style/Hnue.Button.Primary" android:text="Lưu phản hồi" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/request_student_actions" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <com.example.duancongnghe.ChoiceField android:id="@+id/request_rating" android:layout_width="match_parent" android:layout_height="wrap_content" app:labelText="Đánh giá" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/request_rate" style="@style/Hnue.Button.Secondary" android:text="Lưu đánh giá" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

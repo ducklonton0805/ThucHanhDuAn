@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:id="@+id/version_title" style="@style/Hnue.Section" tools:text="Phiên bản 1 · 07/12/2026 09:00" />
+    <LinearLayout android:id="@+id/version_summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Trạng thái đã lưu" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="Nháp · 12 tín chỉ" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/version_items" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

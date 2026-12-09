@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <style name="Theme.DuAnCongNghe.Launch" parent="Theme.DuAnCongNghe">
+        <item name="android:windowSplashScreenBackground">@color/canvas</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/hnue_splash_icon</item>
+    </style>
+</resources>

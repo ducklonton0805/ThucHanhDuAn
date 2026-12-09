@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Học Trình</string>
+    <string name="hnue_learning_system">Hệ thống học tập HNUE</string>
+    <string name="hnue_logo_description">Logo Trường Đại học Sư phạm Hà Nội</string>
+    <string name="login_title">Đăng nhập</string>
+    <string name="login_error_title">Đăng nhập không thành công</string>
+    <string name="login_invalid_credentials">Tài khoản hoặc mật khẩu không đúng. Vui lòng kiểm tra lại.</string>
+    <string name="show_password">Hiện mật khẩu</string>
+    <string name="hide_password">Ẩn mật khẩu</string>
+    <string name="notifications_accessibility_unread">Thông báo, %1$d chưa đọc</string>
+    <string name="notifications_accessibility_read">Thông báo, không có thông báo chưa đọc</string>
+</resources>

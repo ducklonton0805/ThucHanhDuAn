@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <LinearLayout android:id="@+id/academic_summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp" android:background="@drawable/bg_surface" android:layout_marginTop="20dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:baselineAligned="false">
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="@color/muted" android:layout_marginTop="0dp" android:text="Tín chỉ tích lũy" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="30sp" android:textColor="@color/ink" android:layout_marginTop="6dp" android:id="@+id/summary_credits" android:fontFamily="sans-serif-medium" tools:text="50 / 125" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="@color/muted" android:layout_marginTop="0dp" android:text="GPA · hệ 4" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="30sp" android:textColor="@color/primary" android:layout_marginTop="6dp" android:id="@+id/summary_gpa" android:fontFamily="sans-serif-medium" tools:text="3.10" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/summary_gpa10" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="@color/muted" android:layout_marginTop="12dp" tools:text="Trung bình hệ 10: 7.74" />
+        <ProgressBar android:id="@+id/summary_progress" android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="20dp" style="?android:attr/progressBarStyleHorizontal" android:max="125" android:progress="0" tools:progress="50" android:progressTint="@color/primary" android:progressBackgroundTint="@color/primary_soft" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="@color/muted" android:layout_marginTop="10dp" android:id="@+id/summary_remaining" tools:text="Còn 75 tín chỉ · Hoàn thành 40%" />
+    </LinearLayout>
+</LinearLayout>

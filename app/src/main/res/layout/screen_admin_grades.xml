@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_admin_grades">
+    <TextView android:id="@+id/page_title" style="@style/Hnue.Title" android:text="Quản lý điểm" />
+    <TextView android:id="@+id/page_subtitle" style="@style/Hnue.Subtitle" android:text="Chọn một kết quả để chỉnh sửa hoặc nhập điểm mới." />
+    <com.google.android.material.button.MaterialButton android:id="@+id/admin_grade_create" style="@style/Hnue.Button.Primary" android:text="Nhập điểm" />
+    <LinearLayout android:id="@+id/admin_grade_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/screen_roadmap_preferences" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" tools:padding="20dp" tools:context=".MainActivity">
+    <TextView style="@style/Hnue.Metadata" android:text="BẢN XEM TRƯỚC · DỮ LIỆU VÍ DỤ" android:textColor="@color/primary" android:layout_marginBottom="8dp" />
+    <TextView style="@style/Hnue.Title" android:text="Bạn muốn học thế nào?" />
+    <TextView style="@style/Hnue.Subtitle" android:text="Bước 1 / 2 · Thiết lập mục tiêu" />
+    <LinearLayout style="@style/Hnue.Card" android:orientation="vertical">
+        <TextView style="@style/Hnue.FieldLabel" android:text="Mục tiêu học tập" android:labelFor="@id/rp_goal" />
+        <EditText android:id="@+id/rp_goal" style="@style/Hnue.Field" android:hint="Ví dụ: Củng cố Java và chuẩn bị thực tập" android:inputType="textMultiLine|textCapSentences" android:maxLength="300" android:minLines="2" android:gravity="top|start" />
+        <com.example.duancongnghe.ChoiceField android:id="@+id/rp_direction" android:layout_width="match_parent" android:layout_height="wrap_content" app:labelText="Định hướng" />
+        <com.example.duancongnghe.ChoiceField android:id="@+id/rp_pace" android:layout_width="match_parent" android:layout_height="wrap_content" app:labelText="Nhịp học" />
+        <com.example.duancongnghe.ChoiceField android:id="@+id/rp_start_term" android:layout_width="match_parent" android:layout_height="wrap_content" app:labelText="Bắt đầu từ học kỳ" />
+    </LinearLayout>
+    <LinearLayout style="@style/Hnue.Card" android:orientation="vertical">
+        <TextView style="@style/Hnue.NavigationTitle" android:text="Khung phân tích AI" />
+        <TextView style="@style/Hnue.Subtitle" android:text="Kết quả học tập · Học phần còn lại · Điều kiện tiên quyết · Mục tiêu cá nhân" />
+        <TextView style="@style/Hnue.Metadata" android:text="AI chưa kết nối. Bước tiếp theo hiển thị các phương án mẫu, không phải tư vấn cá nhân." android:layout_marginTop="8dp" />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton android:id="@+id/rp_generate" style="@style/Hnue.Button.Primary" android:text="Xem phương án mẫu" />
+</LinearLayout>

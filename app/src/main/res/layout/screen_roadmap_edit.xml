@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/screen_roadmap_edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" tools:padding="20dp" tools:context=".MainActivity">
+    <TextView style="@style/Hnue.Metadata" android:text="BẢN XEM TRƯỚC · DỮ LIỆU VÍ DỤ" android:textColor="@color/primary" android:layout_marginBottom="8dp" />
+    <TextView android:id="@+id/rp_form_title" style="@style/Hnue.Title" android:text="Thông tin lộ trình" />
+    <TextView style="@style/Hnue.Subtitle" android:text="Lưu bản nháp để tiếp tục sắp xếp học phần." />
+    <LinearLayout style="@style/Hnue.Card" android:orientation="vertical">
+        <TextView style="@style/Hnue.FieldLabel" android:text="Tên lộ trình" android:labelFor="@id/rp_name" />
+        <EditText android:id="@+id/rp_name" style="@style/Hnue.Field" android:hint="Ví dụ: Kế hoạch học tập năm 3" android:inputType="textCapSentences" android:maxLength="80" android:minLines="1" android:gravity="top|start" />
+        <TextView style="@style/Hnue.FieldLabel" android:text="Mục tiêu" android:labelFor="@id/rp_edit_goal" />
+        <EditText android:id="@+id/rp_edit_goal" style="@style/Hnue.Field" android:hint="Bạn muốn đạt điều gì?" android:inputType="textMultiLine|textCapSentences" android:maxLength="300" android:minLines="2" android:gravity="top|start" />
+        <com.example.duancongnghe.ChoiceField android:id="@+id/rp_edit_pace" android:layout_width="match_parent" android:layout_height="wrap_content" app:labelText="Nhịp học" />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton android:id="@+id/rp_save" style="@style/Hnue.Button.Primary" android:text="Lưu lộ trình" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/rp_cancel" style="@style/Hnue.Button.Secondary" android:text="Hủy thay đổi" />
+</LinearLayout>

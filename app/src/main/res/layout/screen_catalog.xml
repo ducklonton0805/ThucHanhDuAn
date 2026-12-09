@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_catalog">
+    <TextView android:id="@+id/page_title" style="@style/Hnue.Title" android:text="Tra cứu học phần" />
+    <TextView android:id="@+id/page_subtitle" style="@style/Hnue.Subtitle" android:text="Môn chung và các định hướng trong chương trình." />
+    <include android:id="@+id/catalog_groups" layout="@layout/section_course_groups" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/catalog_create" style="@style/Hnue.Button.Primary" android:text="Thêm học phần" android:visibility="gone" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/catalog_curriculum" style="@style/Hnue.Button.Secondary" android:text="Chương trình đào tạo HNUE" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Tìm theo mã hoặc tên" android:labelFor="@id/catalog_search" />
+    <EditText android:id="@+id/catalog_search" style="@style/Hnue.Field" android:hint="Tìm theo mã hoặc tên" android:inputType="text|textNoSuggestions" android:singleLine="true" android:imeOptions="actionSearch" android:maxLength="80" android:drawableStart="@drawable/ic_search" android:drawablePadding="10dp" />
+    <include layout="@layout/section_search_history" />
+    <com.example.duancongnghe.ChoiceField android:id="@+id/catalog_status" android:layout_width="match_parent" android:layout_height="wrap_content" app:labelText="Trạng thái học phần" />
+    <TextView android:id="@+id/catalog_count" style="@style/Hnue.Metadata" tools:text="74 học phần" android:layout_marginTop="16dp" />
+    <LinearLayout android:id="@+id/catalog_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

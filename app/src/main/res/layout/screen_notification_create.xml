@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_notification_create">
+    <TextView android:id="@+id/page_title" style="@style/Hnue.Title" android:text="Đăng thông báo" />
+    <TextView android:id="@+id/page_subtitle" style="@style/Hnue.Subtitle" android:text="Thông báo sẽ hiển thị cho sinh viên." />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Tiêu đề" android:labelFor="@id/notification_title" />
+    <EditText android:id="@+id/notification_title" style="@style/Hnue.Field" android:hint="Tiêu đề" android:inputType="text" android:singleLine="true" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Nội dung" android:labelFor="@id/notification_body" />
+    <EditText android:id="@+id/notification_body" style="@style/Hnue.Field" android:hint="Nội dung" android:inputType="textMultiLine" android:singleLine="false" android:gravity="top" android:minLines="3" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/notification_save" style="@style/Hnue.Button.Primary" android:text="Đăng" />
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/screen_roadmap_suggestions" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" tools:padding="20dp" tools:context=".MainActivity">
+    <TextView style="@style/Hnue.Metadata" android:text="BẢN XEM TRƯỚC · DỮ LIỆU VÍ DỤ" android:textColor="@color/primary" android:layout_marginBottom="8dp" />
+    <TextView style="@style/Hnue.Title" android:text="Chọn phương án phù hợp" />
+    <TextView style="@style/Hnue.Subtitle" android:text="Bước 2 / 2 · So sánh nhịp học" />
+    <TextView android:id="@+id/rp_goal_summary" style="@style/Hnue.Section" android:text="Mục tiêu của bạn" />
+    <TextView style="@style/Hnue.Subtitle" android:text="Cùng một nhóm 6 học phần ví dụ, được phân bổ theo ba nhịp học. Bạn có thể sửa mọi phương án sau khi lưu." />
+    <LinearLayout android:id="@+id/rp_suggestions" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/rp_change_goal" style="@style/Hnue.Button.Secondary" android:text="Thay đổi mục tiêu" />
+</LinearLayout>

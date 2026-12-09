@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" tools:padding="20dp" android:id="@+id/screen_student_home">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_person" android:tint="@color/primary" android:background="@drawable/bg_blue_soft" android:padding="10dp" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="12dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="23sp" android:textColor="@color/ink" android:layout_marginTop="0dp" android:id="@+id/student_name" android:fontFamily="sans-serif-medium" tools:text="Nguyễn Minh Anh" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="@color/muted" android:layout_marginTop="4dp" android:id="@+id/student_meta" tools:text="Công nghệ thông tin · K24" />
+        </LinearLayout>
+    </LinearLayout>
+    <include layout="@layout/view_academic_summary" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="18sp" android:textColor="@color/ink" android:layout_marginTop="24dp" android:fontFamily="sans-serif-medium" android:text="Học tập" />
+    <LinearLayout android:id="@+id/home_actions" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:id="@+id/home_results" style="@style/Hnue.NavigationRow" android:orientation="horizontal">
+            <ImageView android:id="@+id/item_icon" style="@style/Hnue.NavigationIcon" android:src="@drawable/ic_chart" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp" android:layout_marginEnd="8dp">
+                <TextView android:id="@+id/item_title" style="@style/Hnue.NavigationTitle" android:text="Bảng điểm" />
+                <TextView android:id="@+id/item_subtitle" style="@style/Hnue.NavigationSubtitle" android:text="Điểm thành phần, GPA và tín chỉ" />
+            </LinearLayout>
+            <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_next" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/home_plans" style="@style/Hnue.NavigationRow" android:orientation="horizontal">
+            <ImageView android:id="@+id/item_icon" style="@style/Hnue.NavigationIcon" android:src="@drawable/ic_route" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp" android:layout_marginEnd="8dp">
+                <TextView android:id="@+id/item_title" style="@style/Hnue.NavigationTitle" android:text="Lộ trình học tập" />
+                <TextView android:id="@+id/item_subtitle" style="@style/Hnue.NavigationSubtitle" android:text="Chọn học phần và sắp xếp học kỳ" />
+            </LinearLayout>
+            <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_next" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/home_notifications" style="@style/Hnue.NavigationRow" android:orientation="horizontal">
+            <ImageView android:id="@+id/item_icon" style="@style/Hnue.NavigationIcon" android:src="@drawable/ic_bell" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp" android:layout_marginEnd="8dp">
+                <TextView android:id="@+id/item_title" style="@style/Hnue.NavigationTitle" android:text="Thông báo nhà trường" />
+                <TextView android:id="@+id/item_subtitle" style="@style/Hnue.NavigationSubtitle" android:text="Lịch học và thông tin học vụ" />
+            </LinearLayout>
+            <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_next" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/home_support" style="@style/Hnue.NavigationRow" android:orientation="horizontal">
+            <ImageView android:id="@+id/item_icon" style="@style/Hnue.NavigationIcon" android:src="@drawable/ic_chat" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp" android:layout_marginEnd="8dp">
+                <TextView android:id="@+id/item_title" style="@style/Hnue.NavigationTitle" android:text="Trao đổi và hỗ trợ" />
+                <TextView android:id="@+id/item_subtitle" style="@style/Hnue.NavigationSubtitle" android:text="Gửi yêu cầu, theo dõi phản hồi" />
+            </LinearLayout>
+            <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_next" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/home_ai" style="@style/Hnue.NavigationRow" android:orientation="horizontal">
+            <ImageView android:id="@+id/item_icon" style="@style/Hnue.NavigationIcon" android:src="@drawable/ic_spark" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp" android:layout_marginEnd="8dp">
+                <TextView android:id="@+id/item_title" style="@style/Hnue.NavigationTitle" android:text="Trợ lý AI" />
+                <TextView android:id="@+id/item_subtitle" style="@style/Hnue.NavigationSubtitle" android:text="Tính năng đang phát triển" />
+            </LinearLayout>
+            <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_next" android:importantForAccessibility="no" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

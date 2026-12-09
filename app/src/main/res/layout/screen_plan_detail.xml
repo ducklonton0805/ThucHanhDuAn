@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_plan_detail">
+    <TextView android:id="@+id/plan_detail_name" style="@style/Hnue.Title" tools:text="Kế hoạch học kỳ tiếp theo" />
+    <TextView android:id="@+id/plan_detail_status" style="@style/Hnue.Subtitle" tools:text="Nháp · Phiên bản 1" />
+    <LinearLayout android:id="@+id/plan_detail_goal" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Mục tiêu" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="Thông tin" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/plan_items" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    <LinearLayout android:id="@+id/plan_notices" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    <LinearLayout android:id="@+id/plan_admin_actions" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <com.google.android.material.button.MaterialButton android:id="@+id/plan_approve" style="@style/Hnue.Button.Secondary" android:text="Đã xem xét" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/plan_adjust" style="@style/Hnue.Button.Secondary" android:text="Cần điều chỉnh" />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton android:id="@+id/plan_history" style="@style/Hnue.Button.Secondary" android:text="Lịch sử phiên bản" />
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

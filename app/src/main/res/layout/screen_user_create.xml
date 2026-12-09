@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_user_create">
+    <TextView android:id="@+id/page_title" style="@style/Hnue.Title" android:text="Cấp tài khoản" />
+    <TextView android:id="@+id/page_subtitle" style="@style/Hnue.Subtitle" android:text="Người dùng đổi mật khẩu được cấp ở lần đăng nhập đầu." />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Tên đăng nhập / mã sinh viên" android:labelFor="@id/user_username" />
+    <EditText android:id="@+id/user_username" style="@style/Hnue.Field" android:hint="Tên đăng nhập / mã sinh viên" android:inputType="text" android:singleLine="true" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Họ và tên" android:labelFor="@id/user_name" />
+    <EditText android:id="@+id/user_name" style="@style/Hnue.Field" android:hint="Họ và tên" android:inputType="text" android:singleLine="true" />
+    <com.example.duancongnghe.ChoiceField android:id="@+id/user_role" android:layout_width="match_parent" android:layout_height="wrap_content" app:labelText="Vai trò" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Ngành" android:labelFor="@id/user_major" />
+    <EditText android:id="@+id/user_major" style="@style/Hnue.Field" android:hint="Ngành" android:inputType="text" android:singleLine="true" android:text="Công nghệ thông tin" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Khóa" android:labelFor="@id/user_cohort" />
+    <EditText android:id="@+id/user_cohort" style="@style/Hnue.Field" android:hint="Khóa" android:inputType="text" android:singleLine="true" android:text="K73" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Mật khẩu tạm" android:labelFor="@id/user_password" />
+    <EditText android:id="@+id/user_password" style="@style/Hnue.Field" android:hint="Mật khẩu tạm" android:inputType="textPassword" android:singleLine="true" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/user_save" style="@style/Hnue.Button.Primary" android:text="Cấp tài khoản" />
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

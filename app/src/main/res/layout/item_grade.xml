@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="10dp">
+    <LinearLayout android:id="@+id/grade_row" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:minHeight="96dp" android:background="@drawable/bg_clickable_surface">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginEnd="12dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="12sp" android:textColor="@color/muted" android:layout_marginTop="0dp" android:id="@+id/grade_meta" tools:text="COMP 203 · 3 tín chỉ" android:fontFamily="sans-serif" android:textStyle="normal" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="15sp" android:textColor="@color/ink" android:layout_marginTop="5dp" android:id="@+id/grade_name" android:fontFamily="sans-serif" tools:text="Cấu trúc dữ liệu và giải thuật" android:textStyle="bold" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="end">
+                <TextView android:id="@+id/grade_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="22sp" android:textColor="@color/grade_score" android:fontFamily="sans-serif-medium" tools:text="8.50" />
+                <TextView android:id="@+id/grade_letter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textSize="14sp" android:textColor="@color/primary" android:fontFamily="sans-serif-medium" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/grade_status" style="@style/Hnue.Status" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="12sp" android:textColor="@color/muted" android:layout_marginTop="8dp" android:id="@+id/grade_state" tools:text="Đã đạt · Xem điểm thành phần" />
+    </LinearLayout>
+</LinearLayout>

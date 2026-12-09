@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_account_detail">
+    <TextView android:id="@+id/page_title" style="@style/Hnue.Title" android:text="Tài khoản" />
+    <TextView android:id="@+id/page_subtitle" style="@style/Hnue.Subtitle" android:text="Thông tin tài khoản nhà trường." />
+    <LinearLayout android:id="@+id/account_major" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Hnue.Card">
+        <TextView android:id="@+id/fact_label" style="@style/Hnue.FactLabel" android:text="Ngành / khóa" />
+        <TextView android:id="@+id/fact_value" style="@style/Hnue.FactValue" tools:text="Công nghệ thông tin · K24" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/account_student_actions" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <com.google.android.material.button.MaterialButton android:id="@+id/account_toggle" style="@style/Hnue.Button.Secondary" android:text="Khóa tài khoản" />
+        <TextView style="@style/Hnue.FieldLabel" android:text="Mật khẩu tạm mới" android:labelFor="@id/account_password" />
+        <EditText android:id="@+id/account_password" style="@style/Hnue.Field" android:hint="Mật khẩu tạm mới" android:inputType="textPassword" android:singleLine="true" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/account_reset" style="@style/Hnue.Button.Secondary" android:text="Cấp lại mật khẩu" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

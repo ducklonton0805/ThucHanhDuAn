@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/screen_roadmap_course" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" tools:padding="20dp" tools:context=".MainActivity">
+    <TextView style="@style/Hnue.Metadata" android:text="BẢN XEM TRƯỚC · DỮ LIỆU VÍ DỤ" android:textColor="@color/primary" android:layout_marginBottom="8dp" />
+    <TextView style="@style/Hnue.Title" android:text="Phân bổ học phần" />
+    <TextView style="@style/Hnue.Subtitle" android:text="Chọn học phần và học kỳ dự kiến." />
+    <LinearLayout style="@style/Hnue.Card" android:orientation="vertical">
+        <com.example.duancongnghe.ChoiceField android:id="@+id/rp_course" android:layout_width="match_parent" android:layout_height="wrap_content" app:labelText="Học phần ví dụ" />
+        <com.example.duancongnghe.ChoiceField android:id="@+id/rp_course_term" android:layout_width="match_parent" android:layout_height="wrap_content" app:labelText="Học kỳ dự kiến" />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton android:id="@+id/rp_course_save" style="@style/Hnue.Button.Primary" android:text="Lưu học phần" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/rp_course_remove" style="@style/Hnue.Button.Secondary" android:text="Xóa khỏi lộ trình" />
+</LinearLayout>

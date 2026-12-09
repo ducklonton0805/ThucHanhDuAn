@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/canvas" tools:context=".MainActivity" tools:padding="20dp" android:id="@+id/screen_grade_edit">
+    <TextView android:id="@+id/page_title" style="@style/Hnue.Title" android:text="Nhập điểm học phần" />
+    <TextView android:id="@+id/page_subtitle" style="@style/Hnue.Subtitle" android:text="Điểm tổng kết được hệ thống tính từ ba thành phần." />
+    <com.example.duancongnghe.ChoiceField android:id="@+id/grade_student" android:layout_width="match_parent" android:layout_height="wrap_content" app:labelText="Sinh viên" />
+    <com.example.duancongnghe.ChoiceField android:id="@+id/grade_course" android:layout_width="match_parent" android:layout_height="wrap_content" app:labelText="Học phần" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Học kỳ" android:labelFor="@id/grade_term" />
+    <EditText android:id="@+id/grade_term" style="@style/Hnue.Field" android:hint="Học kỳ" android:inputType="text" android:singleLine="true" android:text="HK1 2026–2027" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Chuyên cần · 10%" android:labelFor="@id/grade_attendance_input" />
+    <EditText android:id="@+id/grade_attendance_input" style="@style/Hnue.Field" android:hint="Chuyên cần · 10%" android:inputType="numberDecimal" android:singleLine="true" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Giữa kỳ · 30%" android:labelFor="@id/grade_midterm_input" />
+    <EditText android:id="@+id/grade_midterm_input" style="@style/Hnue.Field" android:hint="Giữa kỳ · 30%" android:inputType="numberDecimal" android:singleLine="true" />
+    <TextView style="@style/Hnue.FieldLabel" android:text="Cuối kỳ · 60%" android:labelFor="@id/grade_final_input" />
+    <EditText android:id="@+id/grade_final_input" style="@style/Hnue.Field" android:hint="Cuối kỳ · 60%" android:inputType="numberDecimal" android:singleLine="true" />
+    <TextView android:id="@+id/grade_preview" style="@style/Hnue.FactValue" android:text="Nhập đủ ba điểm từ 0 đến 10" android:textColor="@color/primary" android:layout_marginTop="16dp" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/grade_save" style="@style/Hnue.Button.Primary" android:text="Lưu kết quả" />
+    <LinearLayout android:id="@+id/page_messages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

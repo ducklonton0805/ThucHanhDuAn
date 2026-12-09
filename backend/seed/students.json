@@ -1,0 +1,273 @@
+{
+  "purpose": "Hồ sơ và điểm tự tạo phục vụ phát triển, không phải hồ sơ được trường xác thực.",
+  "students": [
+    {
+      "username": "sv01",
+      "name": "Trần Quốc Huy",
+      "major": "Công nghệ thông tin",
+      "cohort": "K73",
+      "grades": [
+        {
+          "term": "HK1 2024–2025",
+          "attendance_score": 9.2,
+          "midterm_score": 7.7,
+          "final_score": 7.4,
+          "course_code": "COMP103"
+        },
+        {
+          "term": "HK1 2024–2025",
+          "attendance_score": 8.7,
+          "midterm_score": 6.8,
+          "final_score": 8.6,
+          "course_code": "COMP122"
+        },
+        {
+          "term": "HK1 2024–2025",
+          "attendance_score": 8.7,
+          "midterm_score": 7.25,
+          "final_score": 7.0,
+          "course_code": "ENGL104"
+        },
+        {
+          "term": "HK1 2024–2025",
+          "attendance_score": 9.7,
+          "midterm_score": 8.15,
+          "final_score": 7.8,
+          "course_code": "MATH159"
+        },
+        {
+          "term": "HK1 2024–2025",
+          "attendance_score": 8.2,
+          "midterm_score": 8.6,
+          "final_score": 8.2,
+          "course_code": "MATH160"
+        },
+        {
+          "term": "HK1 2024–2025",
+          "attendance_score": 8.2,
+          "midterm_score": 6.8,
+          "final_score": 6.6,
+          "course_code": "PHIS105"
+        },
+        {
+          "term": "HK1 2025–2026",
+          "attendance_score": 9.2,
+          "midterm_score": 8.6,
+          "final_score": 6.6,
+          "course_code": "COMP211"
+        },
+        {
+          "term": "HK1 2025–2026",
+          "attendance_score": 9.7,
+          "midterm_score": 6.8,
+          "final_score": 7.0,
+          "course_code": "COMP240"
+        },
+        {
+          "term": "HK1 2025–2026",
+          "attendance_score": 8.7,
+          "midterm_score": 7.7,
+          "final_score": 7.8,
+          "course_code": "COMP272"
+        },
+        {
+          "term": "HK1 2025–2026",
+          "attendance_score": 8.2,
+          "midterm_score": 7.25,
+          "final_score": 7.4,
+          "course_code": "COMP273"
+        },
+        {
+          "term": "HK1 2025–2026",
+          "attendance_score": 8.2,
+          "midterm_score": 7.7,
+          "final_score": 8.6,
+          "course_code": "POLI202"
+        },
+        {
+          "term": "HK1 2025–2026",
+          "attendance_score": 8.7,
+          "midterm_score": 8.15,
+          "final_score": 9.0,
+          "course_code": "POLI204"
+        },
+        {
+          "term": "HK2 2024–2025",
+          "attendance_score": 9.7,
+          "midterm_score": 7.25,
+          "final_score": 8.2,
+          "course_code": "COMP262"
+        },
+        {
+          "term": "HK2 2024–2025",
+          "attendance_score": 8.7,
+          "midterm_score": 8.6,
+          "final_score": 7.4,
+          "course_code": "COMP267"
+        },
+        {
+          "term": "HK2 2024–2025",
+          "attendance_score": 9.2,
+          "midterm_score": 6.8,
+          "final_score": 7.8,
+          "course_code": "COMP271"
+        },
+        {
+          "term": "HK2 2024–2025",
+          "attendance_score": 8.2,
+          "midterm_score": 8.15,
+          "final_score": 7.0,
+          "course_code": "ENGL106"
+        },
+        {
+          "term": "HK2 2024–2025",
+          "attendance_score": 9.2,
+          "midterm_score": 7.25,
+          "final_score": 9.0,
+          "course_code": "POLI104"
+        },
+        {
+          "term": "HK2 2024–2025",
+          "attendance_score": 9.7,
+          "midterm_score": 7.7,
+          "final_score": 6.6,
+          "course_code": "POLI106"
+        }
+      ]
+    },
+    {
+      "username": "sv50",
+      "name": "Nguyễn Minh Anh",
+      "major": "Công nghệ thông tin",
+      "cohort": "K73",
+      "grades": [
+        {
+          "term": "HK1 2024–2025",
+          "attendance_score": 8.0,
+          "midterm_score": 6.5,
+          "final_score": 6.8,
+          "course_code": "PHIS105"
+        },
+        {
+          "term": "HK1 2024–2025",
+          "attendance_score": 8.4,
+          "midterm_score": 7.0,
+          "final_score": 7.2,
+          "course_code": "ENGL104"
+        },
+        {
+          "term": "HK1 2024–2025",
+          "attendance_score": 8.8,
+          "midterm_score": 7.5,
+          "final_score": 7.6,
+          "course_code": "COMP103"
+        },
+        {
+          "term": "HK1 2024–2025",
+          "attendance_score": 9.2,
+          "midterm_score": 8.0,
+          "final_score": 8.0,
+          "course_code": "MATH159"
+        },
+        {
+          "term": "HK1 2024–2025",
+          "attendance_score": 9.6,
+          "midterm_score": 8.5,
+          "final_score": 8.4,
+          "course_code": "MATH160"
+        },
+        {
+          "term": "HK1 2024–2025",
+          "attendance_score": 8.0,
+          "midterm_score": 9.0,
+          "final_score": 8.8,
+          "course_code": "COMP122"
+        },
+        {
+          "term": "HK2 2024–2025",
+          "attendance_score": 8.4,
+          "midterm_score": 6.5,
+          "final_score": 9.2,
+          "course_code": "POLI104"
+        },
+        {
+          "term": "HK2 2024–2025",
+          "attendance_score": 8.8,
+          "midterm_score": 7.0,
+          "final_score": 6.8,
+          "course_code": "POLI106"
+        },
+        {
+          "term": "HK2 2024–2025",
+          "attendance_score": 9.2,
+          "midterm_score": 7.5,
+          "final_score": 7.2,
+          "course_code": "ENGL106"
+        },
+        {
+          "term": "HK2 2024–2025",
+          "attendance_score": 9.6,
+          "midterm_score": 8.0,
+          "final_score": 7.6,
+          "course_code": "COMP267"
+        },
+        {
+          "term": "HK2 2024–2025",
+          "attendance_score": 8.0,
+          "midterm_score": 8.5,
+          "final_score": 8.0,
+          "course_code": "COMP271"
+        },
+        {
+          "term": "HK2 2024–2025",
+          "attendance_score": 8.4,
+          "midterm_score": 9.0,
+          "final_score": 8.4,
+          "course_code": "COMP262"
+        },
+        {
+          "term": "HK1 2025–2026",
+          "attendance_score": 8.8,
+          "midterm_score": 6.5,
+          "final_score": 8.8,
+          "course_code": "POLI202"
+        },
+        {
+          "term": "HK1 2025–2026",
+          "attendance_score": 9.2,
+          "midterm_score": 7.0,
+          "final_score": 9.2,
+          "course_code": "POLI204"
+        },
+        {
+          "term": "HK1 2025–2026",
+          "attendance_score": 9.6,
+          "midterm_score": 7.5,
+          "final_score": 6.8,
+          "course_code": "COMP211"
+        },
+        {
+          "term": "HK1 2025–2026",
+          "attendance_score": 8.0,
+          "midterm_score": 8.0,
+          "final_score": 7.2,
+          "course_code": "COMP240"
+        },
+        {
+          "term": "HK1 2025–2026",
+          "attendance_score": 8.4,
+          "midterm_score": 8.5,
+          "final_score": 7.6,
+          "course_code": "COMP273"
+        },
+        {
+          "term": "HK1 2025–2026",
+          "attendance_score": 8.8,
+          "midterm_score": 9.0,
+          "final_score": 8.0,
+          "course_code": "COMP272"
+        }
+      ]
+    }
+  ]
+}

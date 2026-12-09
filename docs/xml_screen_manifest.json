@@ -1,0 +1,224 @@
+[
+  {
+    "layout": "screen_account_detail",
+    "screen": "Chi tiết tài khoản",
+    "java": "ServerScreens.account",
+    "features": "Khóa/mở,cấp lại mật khẩu,phân quyềnstudent"
+  },
+  {
+    "layout": "screen_admin_grades",
+    "screen": "Quản lý điểm",
+    "java": "ServerScreens.adminGrades",
+    "features": "Danh sách sinh viên/môn/kỳ,mở nhập/sửa"
+  },
+  {
+    "layout": "screen_admin_home",
+    "screen": "Trang chủ admin",
+    "java": "ServerScreens.adminHome",
+    "features": "Đếm sinh viên/học phần,6lối vào quản trị"
+  },
+  {
+    "layout": "screen_advice",
+    "screen": "Trợ lý AI",
+    "java": "ServerScreens.advice",
+    "features": "Giữ giao diện đang phát triển,không gọiAI"
+  },
+  {
+    "layout": "screen_audit",
+    "screen": "Nhật ký quản trị",
+    "java": "ServerScreens.audit",
+    "features": "100thao tác,gắn actor/đối tượng/ngày"
+  },
+  {
+    "layout": "screen_calculation",
+    "screen": "Cách tính điểm",
+    "java": "ServerScreens.results",
+    "features": "Công thức10/30/60,thang8mức,GPA,tín chỉ,học lại"
+  },
+  {
+    "layout": "screen_catalog",
+    "screen": "Tra cứu/quản lý học phần",
+    "java": "ServerScreens.catalog",
+    "features": "4nhóm,trạng thái,tìm không dấu,đếm kết quả;adminthêm môn"
+  },
+  {
+    "layout": "screen_course_detail",
+    "screen": "Chi tiết học phần",
+    "java": "ServerScreens.course",
+    "features": "Mã/tên/tín chỉ,điểm chữ,nhãn đạt,thêm vào kế hoạch/chỉnh sửa"
+  },
+  {
+    "layout": "screen_course_edit",
+    "screen": "Thêm/sửa học phần",
+    "java": "ServerScreens.editCourse",
+    "features": "Mã,tên,tín chỉ,nhóm,tiên quyết,giới thiệu,lưuAPI"
+  },
+  {
+    "layout": "screen_curriculum",
+    "screen": "Chương trình đào tạo",
+    "java": "ServerScreens.curriculum",
+    "features": "Ngành,thời gian,tín chỉ,khối kiến thức,danh sách mã duy nhất"
+  },
+  {
+    "layout": "screen_grade_detail",
+    "screen": "Điểm thành phần",
+    "java": "ServerScreens.gradeDetail",
+    "features": "Tổng,chữ/hệ4,ba thành phần,nhãn đạt,xử lý thiếu điểm"
+  },
+  {
+    "layout": "screen_grade_edit",
+    "screen": "Nhập/sửa điểm",
+    "java": "ServerScreens.gradeForm",
+    "features": "Chọn sinh viên/môn,kỳ,ba điểm,xem trước,lưuSQL"
+  },
+  {
+    "layout": "screen_login",
+    "screen": "Đăng nhập",
+    "java": "StudentScreens.login",
+    "features": "Đăng nhập mã sinh viên/admin, mật khẩu, quên mật khẩu"
+  },
+  {
+    "layout": "screen_notification_create",
+    "screen": "Đăng thông báo",
+    "java": "ServerScreens.createNotification",
+    "features": "Tiêu đề,nội dung,lưu thông báo"
+  },
+  {
+    "layout": "screen_notification_detail",
+    "screen": "Nội dung thông báo",
+    "java": "ServerScreens.notificationDetail",
+    "features": "Nội dung, tự lưu đã đọc, Thử lại khi lưu lỗi; bỏ nút đánh dấu thủ công"
+  },
+  {
+    "layout": "screen_notifications",
+    "screen": "Thông báo",
+    "java": "ServerScreens.notifications",
+    "features": "Danh sách nền/chấm xanh cho chưa đọc; mở nội dung tự lưu đọc; admin đăng thông báo"
+  },
+  {
+    "layout": "screen_password",
+    "screen": "Đổi mật khẩu",
+    "java": "ServerScreens.password",
+    "features": "Mật khẩu hiện tại,mới,khớp xác nhận,bắt buộc lần đầu"
+  },
+  {
+    "layout": "screen_plan_detail",
+    "screen": "Chi tiết lộ trình",
+    "java": "ServerScreens.planDetail",
+    "features": "Admin xem học phần, cảnh báo và đánh dấu đã xem xét/cần điều chỉnh"
+  },
+  {
+    "layout": "screen_plan_history",
+    "screen": "Lịch sử lộ trình",
+    "java": "ServerScreens.planHistory",
+    "features": "Phiên bản,ngày,trạng thái,các môn trong snapshot"
+  },
+  {
+    "layout": "screen_plans",
+    "screen": "Danh sách lộ trình",
+    "java": "ServerScreens.plans",
+    "features": "Admin xem danh sách lộ trình trong SQL; sinh viên dùng frontend mới"
+  },
+  {
+    "layout": "screen_profile",
+    "screen": "Hồ sơ hai vai trò",
+    "java": "ServerScreens.profile",
+    "features": "Tên,tài khoản,ngành/khóa cho sinh viên,đổi mật khẩu/đăng xuất"
+  },
+  {
+    "layout": "screen_recover",
+    "screen": "Khôi phục mật khẩu",
+    "java": "StudentScreens.recover",
+    "features": "Hướng dẫn tài khoản trường cấp, trở lại đăng nhập"
+  },
+  {
+    "layout": "screen_request_create",
+    "screen": "Gửi yêu cầu",
+    "java": "ServerScreens.createRequest",
+    "features": "Tiêu đề,nội dung,gửiSQL"
+  },
+  {
+    "layout": "screen_request_detail",
+    "screen": "Trao đổi/đánh giá",
+    "java": "ServerScreens.requestDetail",
+    "features": "Nội dung,phản hồi;admintrả lời;sinh viênchọn sao/lưu"
+  },
+  {
+    "layout": "screen_results",
+    "screen": "Bảng điểm",
+    "java": "ServerScreens.results",
+    "features": "Tín chỉ/GPA4/TB10,lọc kỳ đúng thứ tự,dòng điểm,chữ/hệ4"
+  },
+  {
+    "layout": "screen_roadmap_add",
+    "screen": "Thêm môn từ danh mục",
+    "java": "RoadmapFrontend.addCatalogCourse",
+    "features": "Chọn bản nháp/kỳ, chống trùng mã môn"
+  },
+  {
+    "layout": "screen_roadmap_course",
+    "screen": "Chỉnh sửa môn trong lộ trình",
+    "java": "RoadmapFrontend.course",
+    "features": "Đổi kỳ hoặc xóa học phần khỏi bản nháp"
+  },
+  {
+    "layout": "screen_roadmap_detail",
+    "screen": "Chi tiết lộ trình",
+    "java": "RoadmapFrontend.detail",
+    "features": "Nhóm môn theo kỳ, tổng tín chỉ, sửa/xóa"
+  },
+  {
+    "layout": "screen_roadmap_edit",
+    "screen": "Tạo/sửa lộ trình",
+    "java": "RoadmapFrontend.edit",
+    "features": "Tên, mục tiêu, nhịp học và kiểm tra nhập liệu"
+  },
+  {
+    "layout": "screen_roadmap_overview",
+    "screen": "Lộ trình học tập",
+    "java": "RoadmapFrontend.overview",
+    "features": "Danh sách bản nháp, tạo/sửa/xóa trong phiên"
+  },
+  {
+    "layout": "screen_roadmap_preferences",
+    "screen": "Mục tiêu học tập",
+    "java": "RoadmapFrontend.preferences",
+    "features": "Khung nhập mục tiêu, định hướng, nhịp học, kỳ bắt đầu"
+  },
+  {
+    "layout": "screen_roadmap_suggestions",
+    "screen": "Phương án gợi ý",
+    "java": "RoadmapFrontend.suggestions",
+    "features": "Ba phương án ví dụ, chọn và lưu vào bộ nhớ phiên"
+  },
+  {
+    "layout": "screen_settings",
+    "screen": "Cấu hình học vụ",
+    "java": "ServerScreens.settings",
+    "features": "Tổng tín chỉ/giới hạn kỳ,lưuAPI"
+  },
+  {
+    "layout": "screen_student_home",
+    "screen": "Trang chủ sinh viên",
+    "java": "ServerScreens.home",
+    "features": "Tên/ngành/khóa, tín chỉ/GPA,5lối vào chức năng"
+  },
+  {
+    "layout": "screen_support",
+    "screen": "Yêu cầu hỗ trợ",
+    "java": "ServerScreens.support",
+    "features": "Sinh viêngửi,xem/đọc;adminquản lý yêu cầu"
+  },
+  {
+    "layout": "screen_user_create",
+    "screen": "Cấp tài khoản",
+    "java": "ServerScreens.createUser",
+    "features": "Username,tên,vai trò,ngành,khóa,mật khẩu tạm"
+  },
+  {
+    "layout": "screen_users",
+    "screen": "Danh sách tài khoản",
+    "java": "ServerScreens.users",
+    "features": "Danh sách, cấp mới và mở chi tiết"
+  }
+]
